@@ -4,6 +4,7 @@ I like video games and supercomputing.
 
 ## Work Experience
 
+- Argonne National Laboratory, Postdoctoral Appointee – AI-Assisted Scientific Visualization and Intelligent Data Exploration (2026 to present).
 - Lawrence Livermore National Laboratory, Defense Science and Technology Intern (summers 2025 and 2026).
 - Argonne National Laboratory, Research Aide at the Leadership Computing Facility (summers 2023 and 2024).
 
